@@ -1,0 +1,212 @@
+{
+  "editores": [
+    {
+      "_id": "ed_sudamericana",
+      "nombre": "Editorial Sudamericana",
+      "pais": "Argentina",
+      "fundacion": 1939
+    },
+    {
+      "_id": "ed_seix_barral",
+      "nombre": "Seix Barral",
+      "pais": "España",
+      "fundacion": 1911
+    },
+    {
+      "_id": "ed_penguin",
+      "nombre": "Penguin Random House",
+      "pais": "Estados Unidos",
+      "fundacion": 2013
+    },
+    {
+      "_id": "ed_minotauro",
+      "nombre": "Ediciones Minotauro",
+      "pais": "España",
+      "fundacion": 1955
+    },
+    {
+      "_id": "ed_anagrama",
+      "nombre": "Editorial Anagrama",
+      "pais": "España",
+      "fundacion": 1969
+    },
+    {
+      "_id": "ed_debate",
+      "nombre": "Debate",
+      "pais": "España",
+      "fundacion": 1977
+    }
+  ],
+  "libros": [
+    {
+      "titulo": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "anio": 1967,
+      "categorias": ["novela", "realismo mágico", "clásico"],
+      "stock": 8,
+      "precio": 19.9,
+      "prestado": false,
+      "editor_id": "ed_sudamericana"
+    },
+    {
+      "titulo": "El amor en los tiempos del cólera",
+      "autor": "Gabriel García Márquez",
+      "anio": 1985,
+      "categorias": ["novela", "romance", "realismo mágico"],
+      "stock": 5,
+      "precio": 17.5,
+      "prestado": true,
+      "editor_id": "ed_sudamericana"
+    },
+    {
+      "titulo": "Rayuela",
+      "autor": "Julio Cortázar",
+      "anio": 1963,
+      "categorias": ["novela", "experimental", "clásico"],
+      "stock": 4,
+      "precio": 18.0,
+      "prestado": false,
+      "editor_id": "ed_sudamericana"
+    },
+    {
+      "titulo": "La ciudad y los perros",
+      "autor": "Mario Vargas Llosa",
+      "anio": 1963,
+      "categorias": ["novela", "drama"],
+      "stock": 6,
+      "precio": 16.5,
+      "prestado": false,
+      "editor_id": "ed_seix_barral"
+    },
+    {
+      "titulo": "Conversación en La Catedral",
+      "autor": "Mario Vargas Llosa",
+      "anio": 1969,
+      "categorias": ["novela", "política", "drama"],
+      "stock": 3,
+      "precio": 21.0,
+      "prestado": true,
+      "editor_id": "ed_seix_barral"
+    },
+    {
+      "titulo": "Don Quijote de la Mancha",
+      "autor": "Miguel de Cervantes",
+      "anio": 1605,
+      "categorias": ["clásico", "aventura"],
+      "stock": 7,
+      "precio": 24.0,
+      "prestado": false,
+      "editor_id": "ed_penguin"
+    },
+    {
+      "titulo": "1984",
+      "autor": "George Orwell",
+      "anio": 1949,
+      "categorias": ["distopía", "ciencia ficción", "política"],
+      "stock": 10,
+      "precio": 14.9,
+      "prestado": true,
+      "editor_id": "ed_penguin"
+    },
+    {
+      "titulo": "Rebelión en la granja",
+      "autor": "George Orwell",
+      "anio": 1945,
+      "categorias": ["sátira", "política", "clásico"],
+      "stock": 9,
+      "precio": 12.5,
+      "prestado": false,
+      "editor_id": "ed_penguin"
+    },
+    {
+      "titulo": "Dune",
+      "autor": "Frank Herbert",
+      "anio": 1965,
+      "categorias": ["ciencia ficción", "aventura", "política"],
+      "stock": 6,
+      "precio": 22.9,
+      "prestado": false,
+      "editor_id": "ed_minotauro"
+    },
+    {
+      "titulo": "Fahrenheit 451",
+      "autor": "Ray Bradbury",
+      "anio": 1953,
+      "categorias": ["ciencia ficción", "distopía"],
+      "stock": 5,
+      "precio": 15.0,
+      "prestado": false,
+      "editor_id": "ed_minotauro"
+    },
+    {
+      "titulo": "Crónicas marcianas",
+      "autor": "Ray Bradbury",
+      "anio": 1950,
+      "categorias": ["ciencia ficción", "cuentos"],
+      "stock": 4,
+      "precio": 14.5,
+      "prestado": true,
+      "editor_id": "ed_minotauro"
+    },
+    {
+      "titulo": "El hobbit",
+      "autor": "J.R.R. Tolkien",
+      "anio": 1937,
+      "categorias": ["fantasía", "aventura"],
+      "stock": 11,
+      "precio": 18.9,
+      "prestado": false,
+      "editor_id": "ed_minotauro"
+    },
+    {
+      "titulo": "Fundación",
+      "autor": "Isaac Asimov",
+      "anio": 1951,
+      "categorias": ["ciencia ficción", "clásico"],
+      "stock": 6,
+      "precio": 16.0,
+      "prestado": false,
+      "editor_id": "ed_penguin"
+    },
+    {
+      "titulo": "Los detectives salvajes",
+      "autor": "Roberto Bolaño",
+      "anio": 1998,
+      "categorias": ["novela", "misterio"],
+      "stock": 4,
+      "precio": 20.5,
+      "prestado": true,
+      "editor_id": "ed_anagrama"
+    },
+    {
+      "titulo": "2666",
+      "autor": "Roberto Bolaño",
+      "anio": 2004,
+      "categorias": ["novela", "misterio", "drama"],
+      "stock": 3,
+      "precio": 25.0,
+      "prestado": false,
+      "editor_id": "ed_anagrama"
+    },
+    {
+      "titulo": "Sapiens: De animales a dioses",
+      "autor": "Yuval Noah Harari",
+      "anio": 2011,
+      "categorias": ["ensayo", "historia", "no ficción"],
+      "stock": 9,
+      "precio": 23.5,
+      "prestado": false,
+      "editor_id": "ed_debate"
+    },
+    {
+      "titulo": "Homo Deus",
+      "autor": "Yuval Noah Harari",
+      "anio": 2015,
+      "categorias": ["ensayo", "historia", "no ficción"],
+      "stock": 5,
+      "precio": 23.9,
+      "prestado": true,
+      "editor_id": "ed_debate"
+    }
+  ]
+}
